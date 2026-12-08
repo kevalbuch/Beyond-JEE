@@ -1,8 +1,8 @@
 {
-"lastChecked":"2026-12-08T01:55:59Z",
+"lastChecked":"2026-12-08T18:14:56Z",
 "stats":{
-"ok":10,
-"failed":8,
+"ok":11,
+"failed":7,
 "total":18,
 "new":0
 },
@@ -13,7 +13,6 @@
 "TG EAPCET",
 "NDA & NA (UPSC)",
 "NEST",
-"IISER IAT",
 "NID DAT"
 ],
 "items":[
