@@ -1,10 +1,10 @@
 {
-"lastChecked":"2026-12-09T03:45:00Z",
+"lastChecked":"2026-12-09T20:48:54Z",
 "stats":{
 "ok":11,
 "failed":7,
 "total":18,
-"new":0
+"new":7
 },
 "failedSources":[
 "JEE Main (NTA)",
@@ -16,6 +16,62 @@
 "NID DAT"
 ],
 "items":[
+{
+"id":"367e3c0c7ccc",
+"time":"2026-12-09T20:48:54Z",
+"source":"CUET-UG",
+"cat":"sci",
+"url":"https://cuet.nta.nic.in",
+"title":"Last Updated: Dec 08, 2026"
+},
+{
+"id":"b1a0dc67973b",
+"time":"2026-12-09T20:48:54Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"Important Dates & Schedule -->"
+},
+{
+"id":"c1e50564b7f3",
+"time":"2026-12-09T20:48:54Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"Eligibility Criteria Soon"
+},
+{
+"id":"de446c7c55b9",
+"time":"2026-12-09T20:48:54Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"Eligibility Criteria & Performance Requirements Soon"
+},
+{
+"id":"786b21fc967a",
+"time":"2026-12-09T20:48:54Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"Biological Sciences, Chemical Sciences, Physical Sciences, Mathematical Sciences, Data Sciences, Earth Environmental and Sustainability Sciences"
+},
+{
+"id":"f04a94ac5b85",
+"time":"2026-12-09T20:48:54Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"Official notifications, application alerts, and examination dates will be updated soon."
+},
+{
+"id":"5eda0927168c",
+"time":"2026-12-09T20:48:54Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"Indian Institute of Science Education and Research Thiruvananthapuram, Maruthamala PO, Vithura, Thiruvananthapuram - 695551, Keralam."
+},
 {
 "id":"ac866016e2d0",
 "time":"2026-12-06T20:26:41Z",
