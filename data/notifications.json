@@ -1,22 +1,85 @@
 {
-"lastChecked":"2026-12-14T07:48:51Z",
+"lastChecked":"2026-12-15T10:01:43Z",
 "stats":{
-"ok":10,
-"failed":8,
+"ok":11,
+"failed":7,
 "total":18,
-"new":0
+"new":8
 },
 "failedSources":[
 "JEE Main (NTA)",
 "BITSAT",
 "KCET (KEA)",
-"AP EAPCET",
 "TG EAPCET",
 "NDA & NA (UPSC)",
 "NEST",
 "NID DAT"
 ],
 "items":[
+{
+"id":"fb8f29c9c250",
+"time":"2026-12-15T10:01:43Z",
+"source":"CUET-UG",
+"cat":"sci",
+"url":"https://cuet.nta.nic.in",
+"title":"Last Updated: Dec 14, 2026"
+},
+{
+"id":"f432e6d98435",
+"time":"2026-12-15T10:01:43Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"Computer Based Test (CBT) on June 6, 2027, 60 questions in Bio, Chem, Math, Phys"
+},
+{
+"id":"b3561d665caf",
+"time":"2026-12-15T10:01:43Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds"
+},
+{
+"id":"4caeceb9730b",
+"time":"2026-12-15T10:01:43Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"IAT 2027 Exam: June 6, 2027 (Sunday)"
+},
+{
+"id":"d2339ce70935",
+"time":"2026-12-15T10:01:43Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"IAT 2027: June 6, 2027"
+},
+{
+"id":"772861ed4751",
+"time":"2026-12-15T10:01:43Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"Announcement of IAT 2027 Examination Date"
+},
+{
+"id":"f0ddda865e4e",
+"time":"2026-12-15T10:01:43Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"The IISER Aptitude Test (IAT) 2027 will be conducted on Sunday, June 6, 2027 across centres in India."
+},
+{
+"id":"d584616761b8",
+"time":"2026-12-15T10:01:43Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"The IISER Aptitude Test (IAT 2027), scheduled on June 6, 2027 (Sunday) , is the single gateway to premier undergraduate science and engineering programmes across all IISERs."
+},
 {
 "id":"541ed91eb085",
 "time":"2026-12-13T13:21:22Z",
