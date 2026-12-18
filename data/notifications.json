@@ -1,18 +1,18 @@
 {
-"lastChecked":"2026-12-18T12:37:30Z",
+"lastChecked":"2026-12-18T21:55:07Z",
 "stats":{
 "ok":11,
 "failed":7,
 "total":18,
-"new":1
+"new":0
 },
 "failedSources":[
 "JEE Main (NTA)",
 "BITSAT",
 "KCET (KEA)",
-"AP EAPCET",
 "TG EAPCET",
 "NDA & NA (UPSC)",
+"NEST",
 "NID DAT"
 ],
 "items":[
