@@ -1,8 +1,8 @@
 {
-"lastChecked":"2026-12-19T11:57:36Z",
+"lastChecked":"2026-12-19T16:58:51Z",
 "stats":{
-"ok":11,
-"failed":7,
+"ok":9,
+"failed":9,
 "total":18,
 "new":0
 },
@@ -10,10 +10,12 @@
 "JEE Main (NTA)",
 "BITSAT",
 "KCET (KEA)",
+"AP EAPCET",
 "TG EAPCET",
 "NDA & NA (UPSC)",
 "NEST",
-"NID DAT"
+"NID DAT",
+"IPMAT Indore (IIM Indore)"
 ],
 "items":[
 {
