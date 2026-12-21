@@ -1,22 +1,46 @@
 {
-"lastChecked":"2026-12-21T05:30:32Z",
+"lastChecked":"2026-12-21T15:04:38Z",
 "stats":{
 "ok":10,
 "failed":8,
 "total":18,
-"new":0
+"new":3
 },
 "failedSources":[
 "JEE Main (NTA)",
 "BITSAT",
 "KCET (KEA)",
+"AP EAPCET",
 "TG EAPCET",
 "NDA & NA (UPSC)",
 "NEST",
-"NID DAT",
-"IPMAT Indore (IIM Indore)"
+"NID DAT"
 ],
 "items":[
+{
+"id":"8dde635c4962",
+"time":"2026-12-21T15:04:38Z",
+"source":"CUET-UG",
+"cat":"sci",
+"url":"https://cuet.nta.nic.in",
+"title":"Last Updated: Dec 21, 2026"
+},
+{
+"id":"a9429e7ece5e",
+"time":"2026-12-21T15:04:38Z",
+"source":"NATA",
+"cat":"des",
+"url":"https://www.nata.in",
+"title":"NATA 2027 - National Aptitude Test in Architecture"
+},
+{
+"id":"86fa6d02e685",
+"time":"2026-12-21T15:04:38Z",
+"source":"NATA",
+"cat":"des",
+"url":"https://www.nata.in",
+"title":"Registration Coming Soon"
+},
 {
 "id":"9cf7b94a206a",
 "time":"2026-12-20T12:06:01Z",
