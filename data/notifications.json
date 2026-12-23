@@ -1,5 +1,5 @@
 {
-"lastChecked":"2026-12-23T05:55:14Z",
+"lastChecked":"2026-12-23T13:40:41Z",
 "stats":{
 "ok":11,
 "failed":7,
@@ -16,6 +16,14 @@
 "NID DAT"
 ],
 "items":[
+{
+"id":"76323dca94d7",
+"time":"2026-12-23T13:40:41Z",
+"source":"NATA",
+"cat":"des",
+"url":"https://www.nata.in",
+"title":"Registration to commence soon"
+},
 {
 "id":"8c144132130c",
 "time":"2026-12-23T05:55:14Z",
