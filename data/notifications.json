@@ -1,10 +1,10 @@
 {
-"lastChecked":"2026-12-24T05:58:10Z",
+"lastChecked":"2026-12-24T13:45:51Z",
 "stats":{
 "ok":11,
 "failed":7,
 "total":18,
-"new":0
+"new":1
 },
 "failedSources":[
 "JEE Main (NTA)",
@@ -16,6 +16,14 @@
 "NID DAT"
 ],
 "items":[
+{
+"id":"456e283b5fa1",
+"time":"2026-12-24T13:45:51Z",
+"source":"IPMAT Indore (IIM Indore)",
+"cat":"mgt",
+"url":"https://www.iimidr.ac.in",
+"title":"Explore GLDPE Programme"
+},
 {
 "id":"76323dca94d7",
 "time":"2026-12-23T13:40:41Z",
