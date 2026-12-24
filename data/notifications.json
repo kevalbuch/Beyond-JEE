@@ -1,5 +1,5 @@
 {
-"lastChecked":"2026-12-24T13:45:51Z",
+"lastChecked":"2026-12-24T22:49:05Z",
 "stats":{
 "ok":11,
 "failed":7,
@@ -16,6 +16,14 @@
 "NID DAT"
 ],
 "items":[
+{
+"id":"1c953ba1faae",
+"time":"2026-12-24T22:49:05Z",
+"source":"CUET-UG",
+"cat":"sci",
+"url":"https://cuet.nta.nic.in",
+"title":"Last Updated: Dec 24, 2026"
+},
 {
 "id":"456e283b5fa1",
 "time":"2026-12-24T13:45:51Z",
