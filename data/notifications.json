@@ -1,21 +1,30 @@
 {
-"lastChecked":"2026-12-25T05:54:30Z",
+"lastChecked":"2026-12-25T13:39:25Z",
 "stats":{
-"ok":11,
-"failed":7,
+"ok":10,
+"failed":8,
 "total":18,
-"new":0
+"new":1
 },
 "failedSources":[
 "JEE Main (NTA)",
 "BITSAT",
 "KCET (KEA)",
+"AP EAPCET",
 "TG EAPCET",
 "NDA & NA (UPSC)",
 "NEST",
 "NID DAT"
 ],
 "items":[
+{
+"id":"72d421851573",
+"time":"2026-12-25T13:39:25Z",
+"source":"CUET-UG",
+"cat":"sci",
+"url":"https://cuet.nta.nic.in",
+"title":"Last Updated: Dec 25, 2026"
+},
 {
 "id":"1c953ba1faae",
 "time":"2026-12-24T22:49:05Z",
