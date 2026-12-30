@@ -1,10 +1,10 @@
 {
-"lastChecked":"2026-12-30T06:12:44Z",
+"lastChecked":"2026-12-30T14:15:02Z",
 "stats":{
 "ok":10,
 "failed":8,
 "total":18,
-"new":0
+"new":1
 },
 "failedSources":[
 "JEE Main (NTA)",
@@ -17,6 +17,14 @@
 "NID DAT"
 ],
 "items":[
+{
+"id":"0c903def277e",
+"time":"2026-12-30T14:15:02Z",
+"source":"IISER IAT",
+"cat":"sci",
+"url":"https://www.iiseradmission.in",
+"title":"Notices & Announcements"
+},
 {
 "id":"9804881568cb",
 "time":"2026-12-29T23:31:05Z",
@@ -488,14 +496,6 @@
 "cat":"sci",
 "url":"https://cuet.nta.nic.in",
 "title":"/ Government of India"
-},
-{
-"id":"c66a1e26d6c7",
-"time":"2026-10-08T05:59:08Z",
-"source":"CUET-UG",
-"cat":"sci",
-"url":"https://cuet.nta.nic.in",
-"title":"/ Ministry of Education"
 }
 ]
 }
