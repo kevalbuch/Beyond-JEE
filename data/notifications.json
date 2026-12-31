@@ -1,10 +1,10 @@
 {
-"lastChecked":"2026-12-31T14:26:36Z",
+"lastChecked":"2026-12-31T23:31:13Z",
 "stats":{
 "ok":10,
 "failed":8,
 "total":18,
-"new":0
+"new":1
 },
 "failedSources":[
 "JEE Main (NTA)",
@@ -17,6 +17,14 @@
 "NID DAT"
 ],
 "items":[
+{
+"id":"81f49c55f7b8",
+"time":"2026-12-31T23:31:13Z",
+"source":"CUET-UG",
+"cat":"sci",
+"url":"https://cuet.nta.nic.in",
+"title":"Last Updated: Dec 31, 2026"
+},
 {
 "id":"0c903def277e",
 "time":"2026-12-30T14:15:02Z",
@@ -488,14 +496,6 @@
 "cat":"mgt",
 "url":"https://www.iimidr.ac.in",
 "title":"IIM Indore Hosts International Conference on ..."
-},
-{
-"id":"4b9f0181b0b4",
-"time":"2026-10-08T05:59:08Z",
-"source":"CUET-UG",
-"cat":"sci",
-"url":"https://cuet.nta.nic.in",
-"title":"/ Government of India"
 }
 ]
 }
